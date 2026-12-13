@@ -26,5 +26,11 @@
     "conseiljs": "^0.3.7",
     "dotenv": "^8.2.0",
     "serialport": "^8.0.7"
+  },
+  "overrides": {
+    "aws-sdk": "2.1693.0",
+    "node-fetch": "2.7.0",
+    "xml2js": "0.6.2",
+    "uuid": "11.1.1"
   }
 }
